@@ -2,7 +2,10 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/", "destination": "/2-trida", "permanent": true },
-    { "source": "/landing", "destination": "/2-trida", "permanent": true }
+    {
+      "source": "/landing",
+      "destination": "/2-trida",
+      "permanent": true
+    }
   ]
 }
